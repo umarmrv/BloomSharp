@@ -1,0 +1,6 @@
+@BloomSharp.Web_HostAddress = http://localhost:5077
+
+GET {{BloomSharp.Web_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

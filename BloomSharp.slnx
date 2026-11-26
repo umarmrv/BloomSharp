@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="BloomSharp.Application/BloomSharp.Application.csproj" />
+  <Project Path="BloomSharp.Domain/BloomSharp.Domain.csproj" />
+  <Project Path="BloomSharp.Infrastructure/BloomSharp.Infrastructure.csproj" />
+  <Project Path="BloomSharp.Web/BloomSharp.Web.csproj" />
+</Solution>
